@@ -1,0 +1,26 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /examples/docker-template/docker
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /examples/mcp_servers/authorization/docker
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /examples/mcp_servers/logging/docker
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /examples/mcp_servers/pctx_code_mode/docker
+    schedule:
+      interval: daily
